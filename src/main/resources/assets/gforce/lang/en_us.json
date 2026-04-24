@@ -1,0 +1,13 @@
+{
+  "itemGroup.gforce": "Example Mod Tab",
+  "block.gforce.example_block": "Example Block",
+  "item.gforce.example_item": "Example Item",
+
+  "gforce.configuration.title": "Create: G-Forces Configs",
+  "gforce.configuration.section.gforce.common.toml": "Create: G-Forces Configs",
+  "gforce.configuration.section.gforce.common.toml.title": "Create: G-Forces Configs",
+  "gforce.configuration.items": "Item List",
+  "gforce.configuration.logDirtBlock": "Log Dirt Block",
+  "gforce.configuration.magicNumberIntroduction": "Magic Number Text",
+  "gforce.configuration.magicNumber": "Magic Number"
+}
